@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.Clientes.controlador.IndexController">
+   <children>
+      <Label layoutX="213.0" layoutY="3.0" text="Customer System" textFill="#da3535">
+         <font>
+            <Font name="Arial Black" size="14.0" />
+         </font></Label>
+      <TableView fx:id="customerTable" layoutX="15.0" layoutY="31.0" onMouseClicked="#loadCustomerToForm" prefHeight="151.0" prefWidth="549.0">
+        <columns>
+          <TableColumn fx:id="customerIdColumn" prefWidth="84.0" text="ID" />
+          <TableColumn fx:id="customerNameColumn" prefWidth="87.0" text="Name" />
+            <TableColumn fx:id="customerAddressColumn" prefWidth="75.0" text="Address" />
+            <TableColumn fx:id="customerPhoneColumn" prefWidth="75.0" text="Phone" />
+            <TableColumn fx:id="customerEmailColumn" prefWidth="75.0" text="Email" />
+            <TableColumn fx:id="customerCityColumn" prefWidth="75.0" text="City" />
+            <TableColumn fx:id="customerCountryColumn" prefWidth="75.0" text="Country" />
+        </columns>
+      </TableView>
+      <AnchorPane layoutX="7.0" layoutY="182.0" prefHeight="225.0" prefWidth="275.0" style="-fx-background-color: #FFDB58;">
+         <children>
+            <Label layoutX="14.0" layoutY="14.0" text="Name" textFill="#16c338">
+               <font>
+                  <Font name="Arial Black" size="12.0" />
+               </font></Label>
+            <Label layoutX="14.0" layoutY="62.0" text="Address" textFill="#3de427">
+               <font>
+                  <Font name="Arial Black" size="12.0" />
+               </font></Label>
+            <Label layoutX="14.0" layoutY="171.0" text="Email" textFill="#25e428">
+               <font>
+                  <Font name="Arial Black" size="12.0" />
+               </font></Label>
+            <Label layoutX="17.0" layoutY="121.0" text="Phone" textFill="#31e449">
+               <font>
+                  <Font name="Arial Black" size="12.0" />
+               </font></Label>
+            <TextField fx:id="txtName" layoutX="14.0" layoutY="31.0" />
+            <TextField fx:id="txtAddress" layoutX="14.0" layoutY="88.0" />
+            <TextField fx:id="txtPhone" layoutX="14.0" layoutY="138.0" />
+            <TextField fx:id="txtEmail" layoutX="14.0" layoutY="188.0" />
+            <Label layoutX="178.0" layoutY="14.0" text="City" textFill="#25eb35" wrapText="true">
+               <font>
+                  <Font name="Arial Black" size="12.0" />
+               </font></Label>
+            <Label layoutX="182.0" layoutY="63.0" text="Country" textFill="#24da1a">
+               <font>
+                  <Font name="Arial Black" size="12.0" />
+               </font></Label>
+            <TextField fx:id="txtCity" layoutX="178.0" layoutY="31.0" prefHeight="25.0" prefWidth="90.0" />
+            <TextField fx:id="txtCountry" layoutX="178.0" layoutY="88.0" prefHeight="17.0" prefWidth="90.0" />
+         </children>
+         <effect>
+            <ColorAdjust />
+         </effect>
+      </AnchorPane>
+      <AnchorPane layoutX="282.0" layoutY="182.0" prefHeight="225.0" prefWidth="315.0">
+         <children>
+            <Button fx:id="btnAdd" layoutX="24.0" layoutY="31.0" mnemonicParsing="false" onAction="#addCustomer" style="-fx-background-color: cyan;" text="Add">
+               <font>
+                  <Font name="Arial Black" size="13.0" />
+               </font></Button>
+            <Button fx:id="btnModify" layoutX="166.0" layoutY="31.0" mnemonicParsing="false" onAction="#modifyCustomer" style="-fx-background-color: cyan;" text="Modify">
+               <font>
+                  <Font name="Arial Black" size="12.0" />
+               </font></Button>
+            <Button fx:id="btnDelete" contentDisplay="TOP" layoutX="14.0" layoutY="154.0" mnemonicParsing="false" onAction="#deleteCustomer" opacity="0.82" style="-fx-background-color: #fe0000;" text="Delete" textAlignment="CENTER" AnchorPane.leftAnchor="14.0">
+               <effect>
+                  <ColorAdjust />
+               </effect>
+               <font>
+                  <Font name="Arial Black" size="13.0" />
+               </font></Button>
+            <Button fx:id="btnClear" layoutX="128.0" layoutY="148.0" mnemonicParsing="false" onAction="#clearForm" style="-fx-background-color: cyan;" text="Clear Form">
+               <font>
+                  <Font name="Arial Black" size="13.0" />
+               </font></Button>
+         </children></AnchorPane>
+   </children>
+</AnchorPane>
